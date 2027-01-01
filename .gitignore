@@ -1,0 +1,31 @@
+# Ignore everything by default so local experiments, ROMs, media, renderers, and tools are NEVER committed
+*
+
+# Allowlist: Documentation & Git config
+!.gitignore
+!README.md
+
+# Allowlist: Core SNES helpers & font/scenery defs
+!snes_emu.py
+!gen_scenery_v23.py
+!sprite_diff_font.inc
+!v22_scenery_defs.inc
+
+# Allowlist: Core 10.02 FPS + 4bpp OAM + 5,680 Hz Real-ACE engine (ace_tas/)
+!ace_tas/
+ace_tas/*
+!ace_tas/bootloader_ntsc_8b.asm
+!ace_tas/saiyanfeld_5680_stage1.asm
+!ace_tas/saiyanfeld_10fps_stage2a.asm
+!ace_tas/saiyanfeld_10fps_stage2b.asm
+!ace_tas/saiyanfeld_10fps_stage3.asm
+!ace_tas/saiyanfeld_real_ace_10fps_4bpp.lsmv
+!ace_tas/saiyanfeld_10fps_manifest.json
+!ace_tas/dump_10fps_play.lua
+!ace_tas/build_percep_palettes.py
+!ace_tas/encode_5680hz_brr.py
+!ace_tas/encode_72x128_4bpp_oam.py
+!ace_tas/encode_10fps_4bpp.py
+!ace_tas/build_real_ace_lsmv.py
+!ace_tas/build_10fps_lsmv.py
+!ace_tas/capture_5680_audio.py

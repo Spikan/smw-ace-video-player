@@ -1,0 +1,21 @@
+{
+  "mode": "10fps_72x128_4bpp",
+  "boot_len": 92,
+  "s1_len": 64609,
+  "s2a_len": 50582,
+  "s2b_len": 58631,
+  "s3_len": 63599,
+  "boot_pump_start": 2504,
+  "boot_jump_line": 2688,
+  "s1_start": 2700,
+  "s1_end": 10777,
+  "s2a_start": 10938,
+  "s2a_end": 17261,
+  "s2b_start": 17292,
+  "s2b_end": 24621,
+  "s3_start": 24652,
+  "s3_end": 32602,
+  "play_start": 32606,
+  "total_frames": 33862,
+  "hw_upload_seconds": 500.8
+}
